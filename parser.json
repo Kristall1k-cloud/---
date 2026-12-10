@@ -1,0 +1,12 @@
+[
+    {
+        "section": "Books",
+        "description": "Afictional bookstorethat desperately wants to be scraped. It's a safe place for beginners learning web scraping and for developers validating their scraping technologies as well. Available at:books.toscrape.com",
+        "link": "http://books.toscrape.com"
+    },
+    {
+        "section": "Quotes",
+        "description": "A websitethat lists quotes from famous people. It has many endpoints showing the quotes in many different ways, each of them including new scraping challenges for you, as described below.",
+        "link": "http://quotes.toscrape.com/"
+    }
+]
